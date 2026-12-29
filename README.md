@@ -2,7 +2,7 @@
 
 Learn about various web app vulnerabiities 
 
-Watch the tutorial : 
+Watch the tutorial : https://youtu.be/nstfz2bt55o
 
 Download locally
 
