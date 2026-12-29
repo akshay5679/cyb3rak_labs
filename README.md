@@ -2,12 +2,12 @@
 
 Learn about various web app vulnerabiities 
 
-watch the tutorial : 
+Watch the tutorial : 
 
-download locally
+Download locally
 
-practice it.
+Practice it.
 
-password : <our youtube channel name>
+Password : our youtube channel name 
 
  
